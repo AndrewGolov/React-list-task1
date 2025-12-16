@@ -25,6 +25,7 @@ export default function App() {
 			setList((upl) => [...list, { id: Date.now(), value }]);
 			setErrorText('');
 			setValue('');
+			setValueValid(false);
 		}
 	};
 
