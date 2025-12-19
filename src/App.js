@@ -22,7 +22,7 @@ export default function App() {
 
 	const onAddButtonClick = () => {
 		if (isValueVaild) {
-			setList((upl) => [...list, { id: Date.now(), value }]);
+			setList([...list, { id: Date.now(), value }]);
 			setErrorText('');
 			setValue('');
 			setValueValid(false);
@@ -42,7 +42,7 @@ export default function App() {
 				<button className={styles.button} onClick={onInputButtonClick}>
 					Ввести новое
 				</button>
-				<button className={styles.button} disabled={!isValueVaild} onClick={onAddButtonClick}>
+				<button className={styles.button} disabled={!isValueVaild} onClick={() => onAddButtonClick()}>
 					Добавить в список
 				</button>
 			</div>
